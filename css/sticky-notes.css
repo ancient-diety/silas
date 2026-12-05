@@ -161,15 +161,15 @@
    NOTE SIZES
 ========================================= */
 
-.note-small {
+.note-size-small {
     min-height: 160px;
 }
 
-.note-medium {
+.note-size-medium {
     min-height: 205px;
 }
 
-.note-large {
+.note-size-large {
     min-height: 260px;
 }
 
@@ -178,19 +178,25 @@
    NOTE COLOURS
 ========================================= */
 
-.note-base {
+.note-color-base,
+.note-color-yellow,
+.note-color-pink,
+.note-color-blue,
+.note-color-green,
+.note-color-purple,
+.note-color-peach {
     background: #887D77;
 }
 
-.note-medium {
+.note-color-medium {
     background: #52423D;
 }
 
-.note-burgundy {
+.note-color-burgundy {
     background: #391214;
 }
 
-.note-deep {
+.note-color-deep {
     background: #160F0C;
 }
 
@@ -204,24 +210,24 @@
     background: #887D77;
 }
 
-.note-medium .sticky-note-content h3,
-.note-medium .sticky-note-content p,
+.note-color-medium .sticky-note-content h3,
+.note-color-medium .sticky-note-content p,
 .note-medium .sticky-note-footer,
-.note-burgundy .sticky-note-content h3,
-.note-burgundy .sticky-note-content p,
+.note-color-burgundy .sticky-note-content h3,
+.note-color-burgundy .sticky-note-content p,
 .note-burgundy .sticky-note-footer,
-.note-deep .sticky-note-content h3,
-.note-deep .sticky-note-content p,
+.note-color-deep .sticky-note-content h3,
+.note-color-deep .sticky-note-content p,
 .note-deep .sticky-note-footer {
     color: #887D77;
 }
 
-.note-medium .sticky-delete-button,
-.note-burgundy .sticky-delete-button,
-.note-deep .sticky-delete-button,
-.note-medium .sticky-delete-button:hover,
-.note-burgundy .sticky-delete-button:hover,
-.note-deep .sticky-delete-button:hover {
+.note-color-medium .sticky-delete-button,
+.note-color-burgundy .sticky-delete-button,
+.note-color-deep .sticky-delete-button,
+.note-color-medium .sticky-delete-button:hover,
+.note-color-burgundy .sticky-delete-button:hover,
+.note-color-deep .sticky-delete-button:hover {
     color: #887D77;
 }
 
