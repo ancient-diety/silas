@@ -171,11 +171,11 @@ colourOptions.forEach((option) => {
 });
 
 
-/* Select yellow by default */
+/* Select the base palette color by default */
 
 const defaultColour =
     document.querySelector(
-        '.note-colour-option[data-colour="yellow"]'
+        '.note-colour-option[data-colour="base"]'
     );
 
 
@@ -337,7 +337,7 @@ if (noteForm) {
             if (colourInput) {
 
                 colourInput.value =
-                    "yellow";
+                    "base";
 
             }
 

@@ -178,28 +178,51 @@
    NOTE COLOURS
 ========================================= */
 
-.note-yellow {
+.note-base {
     background: #887D77;
 }
 
-.note-pink {
-    background: #887D77;
+.note-medium {
+    background: #52423D;
 }
 
-.note-blue {
-    background: #887D77;
+.note-burgundy {
+    background: #391214;
 }
 
-.note-green {
-    background: #887D77;
+.note-deep {
+    background: #160F0C;
 }
 
-.note-purple {
-    background: #887D77;
-}
-
+/* Existing saved notes keep their stored color names. */
+.note-yellow,
+.note-pink,
+.note-blue,
+.note-green,
+.note-purple,
 .note-peach {
     background: #887D77;
+}
+
+.note-medium .sticky-note-content h3,
+.note-medium .sticky-note-content p,
+.note-medium .sticky-note-footer,
+.note-burgundy .sticky-note-content h3,
+.note-burgundy .sticky-note-content p,
+.note-burgundy .sticky-note-footer,
+.note-deep .sticky-note-content h3,
+.note-deep .sticky-note-content p,
+.note-deep .sticky-note-footer {
+    color: #887D77;
+}
+
+.note-medium .sticky-delete-button,
+.note-burgundy .sticky-delete-button,
+.note-deep .sticky-delete-button,
+.note-medium .sticky-delete-button:hover,
+.note-burgundy .sticky-delete-button:hover,
+.note-deep .sticky-delete-button:hover {
+    color: #887D77;
 }
 
 
@@ -577,28 +600,20 @@
         0 0 0 4px var(--cherry);
 }
 
-.colour-yellow {
+.colour-base {
     background: #887D77;
 }
 
-.colour-pink {
-    background: #887D77;
+.colour-medium {
+    background: #52423D;
 }
 
-.colour-blue {
-    background: #887D77;
+.colour-burgundy {
+    background: #391214;
 }
 
-.colour-green {
-    background: #887D77;
-}
-
-.colour-purple {
-    background: #887D77;
-}
-
-.colour-peach {
-    background: #887D77;
+.colour-deep {
+    background: #160F0C;
 }
 
 
