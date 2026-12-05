@@ -4,35 +4,35 @@
    ========================================================= */
 
 .jinx-page {
-    --ivory: #0d0a10;
-    --ivory-dark: #070609;
+    --ivory: #887D77;
+    --ivory-dark: #52423D;
 
-    --cherry: #d92cff;
-    --cherry-dark: #7b168c;
-    --cherry-light: #ff4fcb;
+    --cherry: #391214;
+    --cherry-dark: #160F0C;
+    --cherry-light: #887D77;
 
-    --text: #eee5f1;
-    --muted: #a99aaa;
+    --text: #887D77;
+    --muted: #887D77;
 
-    --border: #39263d;
-    --white: #f7edf8;
+    --border: #52423D;
+    --white: #887D77;
 
     background:
         radial-gradient(
             circle at 15% 20%,
-            rgba(217, 44, 255, 0.12),
+            rgba(57, 18, 20, 0.12),
             transparent 28%
         ),
         radial-gradient(
             circle at 85% 75%,
-            rgba(255, 79, 203, 0.10),
+            rgba(136, 125, 119, 0.1),
             transparent 30%
         ),
         linear-gradient(
             135deg,
-            #0b090d 0%,
-            #120b16 45%,
-            #08070a 100%
+            #160F0C 0%,
+            #160F0C 45%,
+            #160F0C 100%
         );
 
     color: var(--text);
@@ -54,14 +54,14 @@
             45deg,
             transparent 0,
             transparent 11px,
-            rgba(255, 255, 255, 0.035) 12px,
+            rgba(136, 125, 119, 0.035) 12px,
             transparent 13px
         ),
         repeating-linear-gradient(
             -45deg,
             transparent 0,
             transparent 11px,
-            rgba(255, 255, 255, 0.035) 12px,
+            rgba(136, 125, 119, 0.035) 12px,
             transparent 13px
         );
 
@@ -82,7 +82,7 @@
     top: 18%;
     right: -40px;
 
-    color: rgba(255, 79, 203, 0.12);
+    color: rgba(136, 125, 119, 0.12);
     font-size: 3rem;
     letter-spacing: 18px;
 
@@ -100,13 +100,13 @@
     background:
         linear-gradient(
             90deg,
-            rgba(8, 6, 10, 0.98),
-            rgba(24, 10, 28, 0.96),
-            rgba(8, 6, 10, 0.98)
+            rgba(22, 15, 12, 0.98),
+            rgba(22, 15, 12, 0.96),
+            rgba(22, 15, 12, 0.98)
         );
 
-    border-bottom: 1px solid #48214d;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+    border-bottom: 1px solid #391214;
+    box-shadow: 0 8px 30px rgba(22, 15, 12, 0.5);
 
     position: relative;
     z-index: 2;
@@ -115,17 +115,17 @@
 .jinx-page .nav-logo {
     color: var(--cherry-light);
     text-shadow:
-        2px 2px 0 #54105f,
-        -1px -1px 0 rgba(255, 255, 255, 0.08);
+        2px 2px 0 #391214,
+        -1px -1px 0 rgba(136, 125, 119, 0.08);
 }
 
 .jinx-page .nav-links a {
-    color: #b9a6bb;
+    color: #887D77;
 }
 
 .jinx-page .nav-links a:hover,
 .jinx-page .nav-links a.active {
-    color: #ff4fcb;
+    color: #887D77;
 }
 
 
@@ -140,12 +140,12 @@
     background:
         linear-gradient(
             135deg,
-            #100b12,
-            #1c0c20 50%,
-            #0b090d
+            #160F0C,
+            #160F0C 50%,
+            #160F0C
         );
 
-    border-bottom: 1px solid #432348;
+    border-bottom: 1px solid #391214;
 }
 
 .jinx-page .profile-header::before {
@@ -155,7 +155,7 @@
     right: -15px;
     bottom: 18px;
 
-    color: rgba(255, 79, 203, 0.10);
+    color: rgba(136, 125, 119, 0.1);
     font-size: clamp(2rem, 7vw, 6rem);
     font-weight: 900;
     white-space: nowrap;
@@ -170,7 +170,7 @@
     left: 4%;
     bottom: 10%;
 
-    color: rgba(217, 44, 255, 0.22);
+    color: rgba(22, 15, 12, 0.22);
     font-size: 1.4rem;
     letter-spacing: 12px;
 
@@ -178,22 +178,22 @@
 }
 
 .jinx-page .profile-eyebrow {
-    color: #ff4fcb;
+    color: #887D77;
     letter-spacing: 0.22em;
 }
 
 .jinx-page .profile-header h1 {
-    color: #f6eaf7;
+    color: #887D77;
 
     text-shadow:
-        3px 2px 0 #7b168c,
-        -2px -2px 0 rgba(255, 79, 203, 0.35);
+        3px 2px 0 #391214,
+        -2px -2px 0 rgba(136, 125, 119, 0.35);
 
     transform: rotate(-1deg);
 }
 
 .jinx-page .profile-role {
-    color: #c87bd0;
+    color: #887D77;
 }
 
 
@@ -202,11 +202,11 @@
    ========================================================= */
 
 .jinx-page .back-link {
-    color: #c98ad0;
+    color: #887D77;
 }
 
 .jinx-page .back-link:hover {
-    color: #ff4fcb;
+    color: #887D77;
 }
 
 
@@ -220,15 +220,15 @@
     background:
         linear-gradient(
             145deg,
-            rgba(20, 13, 22, 0.94),
-            rgba(10, 8, 12, 0.97)
+            rgba(22, 15, 12, 0.94),
+            rgba(22, 15, 12, 0.97)
         );
 
-    border: 1px solid #342338;
+    border: 1px solid #160F0C;
 
     box-shadow:
-        8px 10px 0 rgba(76, 19, 83, 0.18),
-        -4px -3px 0 rgba(255, 79, 203, 0.025);
+        8px 10px 0 rgba(57, 18, 20, 0.18),
+        -4px -3px 0 rgba(136, 125, 119, 0.025);
 
     border-radius: 11px;
 
@@ -260,12 +260,12 @@
    ========================================================= */
 
 .jinx-page .eyebrow {
-    color: #d92cff;
+    color: #160F0C;
 }
 
 .jinx-page .profile-section-heading h2 {
-    color: #f4e6f5;
-    text-shadow: 2px 2px 0 rgba(123, 22, 140, 0.7);
+    color: #887D77;
+    text-shadow: 2px 2px 0 rgba(57, 18, 20, 0.7);
 }
 
 
@@ -274,7 +274,7 @@
    ========================================================= */
 
 .jinx-page .profile-about {
-    border-left: 4px solid #d92cff;
+    border-left: 4px solid #391214;
 
     position: relative;
 }
@@ -286,14 +286,14 @@
     right: 8%;
     top: 12%;
 
-    color: #ff4fcb;
+    color: #887D77;
     font-size: 2rem;
 
     transform: rotate(18deg);
 }
 
 .jinx-page .profile-about-text {
-    color: #ddd0df;
+    color: #887D77;
 }
 
 
@@ -305,15 +305,15 @@
     background:
         linear-gradient(
             135deg,
-            #171019,
-            #0d0a10
+            #160F0C,
+            #160F0C
         );
 
-    border: 1px solid #47264b;
+    border: 1px solid #391214;
     border-radius: 7px;
 
     box-shadow:
-        4px 4px 0 rgba(217, 44, 255, 0.10);
+        4px 4px 0 rgba(57, 18, 20, 0.1);
 }
 
 .jinx-page .profile-fact:nth-child(even) {
@@ -321,11 +321,11 @@
 }
 
 .jinx-page .profile-fact-label {
-    color: #a763b0;
+    color: #160F0C;
 }
 
 .jinx-page .profile-fact-value {
-    color: #f3e6f5;
+    color: #887D77;
 }
 
 
@@ -334,15 +334,15 @@
    ========================================================= */
 
 .jinx-page .profile-tag {
-    background: #1b0d20;
-    border: 1px solid #7b168c;
+    background: #160F0C;
+    border: 1px solid #391214;
 
-    color: #ff79d6;
+    color: #887D77;
 
     border-radius: 4px;
 
     box-shadow:
-        3px 3px 0 #4a0d54;
+        3px 3px 0 #391214;
 
     transform: rotate(-1deg);
 }
@@ -366,17 +366,17 @@
     background:
         linear-gradient(
             120deg,
-            rgba(31, 14, 35, 0.95),
-            rgba(11, 8, 13, 0.95)
+            rgba(22, 15, 12, 0.95),
+            rgba(22, 15, 12, 0.95)
         );
 
-    border-left: 3px solid #ff4fcb;
-    border-right: 1px solid #432348;
+    border-left: 3px solid #887D77;
+    border-right: 1px solid #391214;
 
-    color: #ded1df;
+    color: #887D77;
 
     box-shadow:
-        6px 6px 0 rgba(123, 22, 140, 0.15);
+        6px 6px 0 rgba(57, 18, 20, 0.15);
 }
 
 .jinx-page .profile-text::before {
@@ -386,7 +386,7 @@
     right: 18px;
     top: 12px;
 
-    color: rgba(255, 79, 203, 0.35);
+    color: rgba(136, 125, 119, 0.35);
 }
 
 
@@ -400,15 +400,15 @@
     background:
         linear-gradient(
             135deg,
-            #130c17,
-            #09080b
+            #160F0C,
+            #160F0C
         );
 
-    border: 1px solid #402344;
+    border: 1px solid #391214;
     border-radius: 9px;
 
     box-shadow:
-        5px 5px 0 rgba(217, 44, 255, 0.10);
+        5px 5px 0 rgba(57, 18, 20, 0.1);
 }
 
 .jinx-page .profile-list-card:first-child {
@@ -420,11 +420,11 @@
 }
 
 .jinx-page .profile-list-card h3 {
-    color: #ff4fcb;
+    color: #887D77;
 }
 
 .jinx-page .profile-list-card li::marker {
-    color: #d92cff;
+    color: #160F0C;
 }
 
 
@@ -436,15 +436,15 @@
     background:
         linear-gradient(
             145deg,
-            #180c1c,
-            #0c090e
+            #160F0C,
+            #160F0C
         );
 
-    border: 1px solid #45264a;
+    border: 1px solid #391214;
     border-radius: 6px;
 
     box-shadow:
-        4px 5px 0 rgba(255, 79, 203, 0.08);
+        4px 5px 0 rgba(136, 125, 119, 0.08);
 }
 
 .jinx-page .relationship-card:nth-child(odd) {
@@ -456,7 +456,7 @@
 }
 
 .jinx-page .relationship-card h3 {
-    color: #e9b5e6;
+    color: #887D77;
 }
 
 
@@ -468,20 +468,20 @@
     background:
         linear-gradient(
             90deg,
-            #09070a,
-            #170b1b,
-            #09070a
+            #160F0C,
+            #160F0C,
+            #160F0C
         );
 
-    border-top: 1px solid #422146;
+    border-top: 1px solid #391214;
 }
 
 .jinx-page .footer-left {
-    color: #ff4fcb;
+    color: #887D77;
 }
 
 .jinx-page .footer-right {
-    color: #927395;
+    color: #160F0C;
 }
 
 
@@ -490,8 +490,8 @@
    ========================================================= */
 
 .jinx-page ::selection {
-    background: #d92cff;
-    color: #080609;
+    background: #391214;
+    color: #160F0C;
 }
 
 

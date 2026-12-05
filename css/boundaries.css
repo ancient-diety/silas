@@ -130,7 +130,7 @@
     border-color: var(--cherry-light);
 
     box-shadow:
-        0 12px 30px rgba(60, 30, 30, 0.07);
+        0 12px 30px rgba(57, 18, 20, 0.07);
 }
 
 
@@ -170,7 +170,7 @@
 
 .boundary-note .eyebrow {
     margin-bottom: 12px;
-    color: #f2dadd;
+    color: #887D77;
 }
 
 
@@ -181,7 +181,7 @@
 
 
 .boundary-note p:last-child {
-    color: #f3dfe1;
+    color: #887D77;
 
     font-size: 1rem;
     line-height: 1.8;

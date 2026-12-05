@@ -117,7 +117,7 @@
 
     margin-bottom: 28px;
 
-    color: #f2dadd;
+    color: #887D77;
 
     font-size: 0.75rem;
     font-weight: 800;
@@ -132,7 +132,7 @@
 
     border-radius: 50%;
 
-    background: #f7d7dc;
+    background: #887D77;
 }
 
 .current-front-name {
@@ -144,7 +144,7 @@
 .current-front-time {
     margin-top: 12px;
 
-    color: #f2dadd;
+    color: #887D77;
 
     font-size: 0.95rem;
 }
@@ -195,7 +195,7 @@
     border-color: var(--cherry-light);
 
     box-shadow:
-        0 12px 30px rgba(60, 30, 30, 0.07);
+        0 12px 30px rgba(57, 18, 20, 0.07);
 }
 
 
@@ -595,7 +595,7 @@
 
     border-radius: var(--radius-large);
 
-    box-shadow: 0 8px 30px rgba(80, 40, 40, 0.05);
+    box-shadow: 0 8px 30px rgba(57, 18, 20, 0.05);
 }
 
 
@@ -675,13 +675,13 @@
     border-color: var(--cherry-light);
 
     box-shadow:
-        0 0 0 4px rgba(184, 74, 92, 0.09);
+        0 0 0 4px rgba(136, 125, 119, 0.09);
 }
 
 
 .front-form-group input::placeholder,
 .front-form-group textarea::placeholder {
-    color: #a99a96;
+    color: #887D77;
 }
 
 
@@ -749,12 +749,12 @@
 
 
 .front-type-option.selected {
-    background: #fff0f2;
+    background: #887D77;
 
     border-color: var(--cherry);
 
     box-shadow:
-        0 0 0 3px rgba(143, 38, 56, 0.08);
+        0 0 0 3px rgba(57, 18, 20, 0.08);
 }
 
 
@@ -795,7 +795,7 @@
 
     border-radius: var(--radius-small);
 
-    color: white;
+    color: #887D77;
 
     font-family: inherit;
 
@@ -817,7 +817,7 @@
     transform: translateY(-1px);
 
     box-shadow:
-        0 6px 18px rgba(143, 38, 56, 0.18);
+        0 6px 18px rgba(57, 18, 20, 0.18);
 }
 
 
@@ -916,7 +916,7 @@
 
     background: transparent;
 
-    border: 1px solid #e4cfd2;
+    border: 1px solid #887D77;
 
     border-radius: var(--radius-small);
 
@@ -937,7 +937,7 @@
 
 
 .remove-front-button:hover {
-    background: #fff0f2;
+    background: #887D77;
 
     border-color: var(--cherry-light);
 

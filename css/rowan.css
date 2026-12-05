@@ -10,25 +10,25 @@
 
 .rowan-page {
 
-    --ivory: #171719;
-    --ivory-dark: #242426;
+    --ivory: #887D77;
+    --ivory-dark: #52423D;
 
-    --cherry: #b3122f;
-    --cherry-dark: #720b1e;
-    --cherry-light: #e02a4c;
+    --cherry: #391214;
+    --cherry-dark: #160F0C;
+    --cherry-light: #887D77;
 
-    --text: #eeeeee;
-    --muted: #a5a5aa;
+    --text: #887D77;
+    --muted: #887D77;
 
-    --border: #3b3b40;
-    --white: #202023;
+    --border: #52423D;
+    --white: #887D77;
 
-    --rowan-black: #101012;
-    --rowan-charcoal: #1b1b1e;
-    --rowan-grey: #66666d;
-    --rowan-silver: #b8b8bd;
-    --rowan-crimson: #b3122f;
-    --rowan-bright: #ed3152;
+    --rowan-black: #160F0C;
+    --rowan-charcoal: #160F0C;
+    --rowan-grey: #887D77;
+    --rowan-silver: #887D77;
+    --rowan-crimson: #391214;
+    --rowan-bright: #391214;
 }
 
 
@@ -40,10 +40,10 @@
     background:
         linear-gradient(
             135deg,
-            rgba(179, 18, 47, 0.05) 0%,
+            rgba(57, 18, 20, 0.05) 0%,
             transparent 25%,
             transparent 75%,
-            rgba(255, 255, 255, 0.025) 100%
+            rgba(136, 125, 119, 0.025) 100%
         ),
         var(--ivory);
 
@@ -66,7 +66,7 @@
     top: 35px;
     right: -10px;
 
-    color: rgba(179, 18, 47, 0.08);
+    color: rgba(22, 15, 12, 0.08);
 
     font-size: clamp(2rem, 6vw, 5rem);
     font-weight: 900;
@@ -84,7 +84,7 @@
 ========================================= */
 
 .rowan-page .navbar {
-    border-bottom-color: #343438;
+    border-bottom-color: #52423D;
 }
 
 .rowan-page .nav-logo {
@@ -142,11 +142,11 @@
 
 
 .rowan-page .profile-header h1 {
-    color: #f2f2f2;
+    color: #887D77;
 
     text-shadow:
         3px 0 var(--rowan-crimson),
-        -2px 0 rgba(255, 255, 255, 0.08);
+        -2px 0 rgba(136, 125, 119, 0.08);
 }
 
 
@@ -176,7 +176,7 @@
     top: 34px;
     right: 0;
 
-    color: rgba(179, 18, 47, 0.55);
+    color: rgba(22, 15, 12, 0.55);
 
     font-size: 0.7rem;
     font-weight: 900;
@@ -196,11 +196,11 @@
 ========================================= */
 
 .rowan-page h2 {
-    color: #eeeeee;
+    color: #887D77;
 }
 
 .rowan-page h3 {
-    color: #eeeeee;
+    color: #887D77;
 }
 
 
@@ -222,7 +222,7 @@
 
 
 .rowan-page .profile-about-text p {
-    color: #bcbcc1;
+    color: #887D77;
 }
 
 
@@ -232,7 +232,7 @@
 
 .rowan-page .profile-fact {
     background: var(--rowan-charcoal);
-    border-color: #3d3d42;
+    border-color: #52423D;
 
     position: relative;
     overflow: hidden;
@@ -262,7 +262,7 @@
 
 
 .rowan-page .profile-fact-value {
-    color: #f0f0f0;
+    color: #887D77;
 }
 
 
@@ -272,9 +272,9 @@
 
 .rowan-page .profile-tag {
     background: var(--rowan-charcoal);
-    color: #eeeeee;
+    color: #887D77;
 
-    border: 1px solid #4a4a4f;
+    border: 1px solid #52423D;
 
     border-radius: 5px;
 
@@ -286,7 +286,7 @@
 
 
 .rowan-page .profile-tag:hover {
-    background: #29292d;
+    background: #160F0C;
     border-color: var(--rowan-bright);
 
     transform:
@@ -306,16 +306,16 @@
 
     background: var(--rowan-charcoal);
 
-    border: 1px solid #3d3d42;
+    border: 1px solid #52423D;
     border-left: 5px solid var(--rowan-crimson);
 
     box-shadow:
-        10px 10px 0 rgba(179, 18, 47, 0.15);
+        10px 10px 0 rgba(57, 18, 20, 0.15);
 }
 
 
 .rowan-page .profile-text p {
-    color: #c7c7ca;
+    color: #887D77;
 }
 
 
@@ -328,7 +328,7 @@
 
     background: var(--rowan-charcoal);
 
-    border-color: #3d3d42;
+    border-color: #52423D;
 
     border-radius: 10px;
 
@@ -358,12 +358,12 @@
 
 
 .rowan-page .profile-list-card h3 {
-    color: #eeeeee;
+    color: #887D77;
 }
 
 
 .rowan-page .profile-list-card li {
-    color: #bdbdc2;
+    color: #887D77;
 }
 
 
@@ -381,7 +381,7 @@
 
     background: var(--rowan-charcoal);
 
-    border-color: #3d3d42;
+    border-color: #52423D;
 
     border-radius: 8px;
 
@@ -397,7 +397,7 @@
     top: 8px;
     right: 14px;
 
-    color: rgba(179, 18, 47, 0.5);
+    color: rgba(22, 15, 12, 0.5);
 
     font-size: 1.3rem;
     font-weight: 900;
@@ -405,7 +405,7 @@
 
 
 .rowan-page .relationship-card h3 {
-    color: #f1f1f1;
+    color: #887D77;
 }
 
 
@@ -427,7 +427,7 @@
 .rowan-page .profile-header h1::selection,
 .rowan-page .profile-section-heading h2::selection {
     background: var(--rowan-crimson);
-    color: white;
+    color: #887D77;
 }
 
 
@@ -436,7 +436,7 @@
 ========================================= */
 
 .rowan-page footer {
-    border-top-color: #343438;
+    border-top-color: #52423D;
 }
 
 
@@ -446,7 +446,7 @@
 
 
 .rowan-page .footer-right {
-    color: #77777d;
+    color: #160F0C;
 }
 
 
@@ -480,7 +480,7 @@
     .rowan-page .profile-text {
         padding: 24px;
         box-shadow:
-            6px 6px 0 rgba(179, 18, 47, 0.15);
+            6px 6px 0 rgba(57, 18, 20, 0.15);
     }
 
 }

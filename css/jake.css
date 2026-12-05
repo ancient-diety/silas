@@ -4,31 +4,31 @@
    ========================================================= */
 
 .jake-page {
-    --ivory: #f3f5e9;
-    --ivory-dark: #e4e9d8;
+    --ivory: #887D77;
+    --ivory-dark: #52423D;
 
-    --cherry: #628c68;
-    --cherry-dark: #456b4d;
-    --cherry-light: #82a987;
+    --cherry: #391214;
+    --cherry-dark: #160F0C;
+    --cherry-light: #887D77;
 
-    --text: #26342a;
-    --muted: #718073;
+    --text: #160F0C;
+    --muted: #160F0C;
 
-    --border: #cbd6c4;
-    --white: #fbfcf5;
+    --border: #52423D;
+    --white: #887D77;
 
     background:
         radial-gradient(
             circle at 15% 20%,
-            rgba(130, 169, 135, 0.16),
+            rgba(136, 125, 119, 0.16),
             transparent 30%
         ),
         radial-gradient(
             circle at 85% 75%,
-            rgba(98, 140, 104, 0.12),
+            rgba(136, 125, 119, 0.12),
             transparent 32%
         ),
-        #f3f5e9;
+        #887D77;
 
     color: var(--text);
 }
@@ -45,7 +45,7 @@
     top: 18%;
     right: -20px;
 
-    color: rgba(69, 107, 77, 0.10);
+    color: rgba(22, 15, 12, 0.1);
     font-size: 2.2rem;
     letter-spacing: 14px;
 
@@ -61,7 +61,7 @@
     bottom: 12%;
     left: 4%;
 
-    color: rgba(98, 140, 104, 0.14);
+    color: rgba(22, 15, 12, 0.14);
     font-size: 5rem;
 
     transform: rotate(-18deg);
@@ -78,29 +78,29 @@
     background:
         linear-gradient(
             90deg,
-            #edf1e4,
-            #f7f8ef,
-            #e9eee1
+            #887D77,
+            #887D77,
+            #887D77
         );
 
-    border-bottom: 1px solid #ccd7c7;
-    box-shadow: 0 5px 18px rgba(50, 75, 56, 0.07);
+    border-bottom: 1px solid #887D77;
+    box-shadow: 0 5px 18px rgba(82, 66, 61, 0.07);
 
     position: relative;
     z-index: 2;
 }
 
 .jake-page .nav-logo {
-    color: #456b4d;
+    color: #160F0C;
 }
 
 .jake-page .nav-links a {
-    color: #6d7c70;
+    color: #160F0C;
 }
 
 .jake-page .nav-links a:hover,
 .jake-page .nav-links a.active {
-    color: #456b4d;
+    color: #160F0C;
 }
 
 
@@ -115,12 +115,12 @@
     background:
         linear-gradient(
             135deg,
-            #e7ecdc,
-            #f4f6ec 55%,
-            #dce7d8
+            #887D77,
+            #887D77 55%,
+            #887D77
         );
 
-    border-bottom: 1px solid #c7d3c2;
+    border-bottom: 1px solid #887D77;
 }
 
 /* little handwritten corner doodle */
@@ -132,7 +132,7 @@
     right: 7%;
     top: 28%;
 
-    color: rgba(69, 107, 77, 0.22);
+    color: rgba(22, 15, 12, 0.22);
     font-size: 2rem;
     letter-spacing: 8px;
 
@@ -148,28 +148,28 @@
     left: 5%;
     bottom: 12%;
 
-    color: rgba(98, 140, 104, 0.22);
+    color: rgba(22, 15, 12, 0.22);
     letter-spacing: 5px;
 
     transform: rotate(1deg);
 }
 
 .jake-page .profile-eyebrow {
-    color: #628c68;
+    color: #160F0C;
     letter-spacing: 0.18em;
 }
 
 .jake-page .profile-header h1 {
-    color: #304a35;
+    color: #160F0C;
 
     text-shadow:
-        2px 2px 0 rgba(130, 169, 135, 0.35);
+        2px 2px 0 rgba(136, 125, 119, 0.35);
 
     letter-spacing: 0.01em;
 }
 
 .jake-page .profile-role {
-    color: #718073;
+    color: #160F0C;
 }
 
 
@@ -178,11 +178,11 @@
    ========================================================= */
 
 .jake-page .back-link {
-    color: #628c68;
+    color: #160F0C;
 }
 
 .jake-page .back-link:hover {
-    color: #456b4d;
+    color: #160F0C;
 }
 
 
@@ -196,15 +196,15 @@
     background:
         linear-gradient(
             145deg,
-            rgba(251, 252, 245, 0.96),
-            rgba(239, 244, 233, 0.96)
+            rgba(136, 125, 119, 0.96),
+            rgba(136, 125, 119, 0.96)
         );
 
-    border: 1px solid #cbd6c4;
+    border: 1px solid #887D77;
     border-radius: 22px;
 
     box-shadow:
-        0 7px 20px rgba(58, 82, 62, 0.07);
+        0 7px 20px rgba(82, 66, 61, 0.07);
 
     transform: rotate(-0.15deg);
 }
@@ -229,11 +229,11 @@
    ========================================================= */
 
 .jake-page .eyebrow {
-    color: #628c68;
+    color: #160F0C;
 }
 
 .jake-page .profile-section-heading h2 {
-    color: #304a35;
+    color: #160F0C;
 }
 
 
@@ -242,7 +242,7 @@
    ========================================================= */
 
 .jake-page .profile-about {
-    border-left: 3px solid #82a987;
+    border-left: 3px solid #887D77;
 
     position: relative;
 }
@@ -254,14 +254,14 @@
     right: 7%;
     top: 13%;
 
-    color: rgba(69, 107, 77, 0.20);
+    color: rgba(22, 15, 12, 0.2);
     font-size: 1.5rem;
 
     transform: rotate(-4deg);
 }
 
 .jake-page .profile-about-text {
-    color: #405044;
+    color: #160F0C;
 }
 
 
@@ -270,13 +270,13 @@
    ========================================================= */
 
 .jake-page .profile-fact {
-    background: #f7f9f1;
+    background: #887D77;
 
-    border: 1px solid #d0dac9;
+    border: 1px solid #887D77;
     border-radius: 16px;
 
     box-shadow:
-        3px 4px 0 rgba(98, 140, 104, 0.08);
+        3px 4px 0 rgba(136, 125, 119, 0.08);
 }
 
 .jake-page .profile-fact:nth-child(even) {
@@ -284,11 +284,11 @@
 }
 
 .jake-page .profile-fact-label {
-    color: #718073;
+    color: #160F0C;
 }
 
 .jake-page .profile-fact-value {
-    color: #304a35;
+    color: #160F0C;
 }
 
 
@@ -297,12 +297,12 @@
    ========================================================= */
 
 .jake-page .profile-tag {
-    background: #e8efe3;
+    background: #887D77;
 
-    border: 1px solid #b9ccb9;
+    border: 1px solid #887D77;
     border-radius: 999px;
 
-    color: #456b4d;
+    color: #160F0C;
 
     box-shadow: none;
 
@@ -328,16 +328,16 @@
     background:
         linear-gradient(
             135deg,
-            #f7f9f1,
-            #edf3e8
+            #887D77,
+            #887D77
         );
 
-    border-left: 2px solid #82a987;
+    border-left: 2px solid #887D77;
 
-    color: #405044;
+    color: #160F0C;
 
     box-shadow:
-        4px 5px 0 rgba(98, 140, 104, 0.07);
+        4px 5px 0 rgba(136, 125, 119, 0.07);
 }
 
 .jake-page .profile-text::before {
@@ -347,7 +347,7 @@
     right: 18px;
     top: 12px;
 
-    color: rgba(69, 107, 77, 0.20);
+    color: rgba(22, 15, 12, 0.2);
     font-size: 1.4rem;
 
     transform: rotate(-12deg);
@@ -362,15 +362,15 @@
     background:
         linear-gradient(
             145deg,
-            #f8faf3,
-            #edf3e8
+            #887D77,
+            #887D77
         );
 
-    border: 1px solid #cbd6c4;
+    border: 1px solid #887D77;
     border-radius: 18px;
 
     box-shadow:
-        4px 5px 0 rgba(58, 82, 62, 0.06);
+        4px 5px 0 rgba(82, 66, 61, 0.06);
 }
 
 .jake-page .profile-list-card:first-child {
@@ -382,11 +382,11 @@
 }
 
 .jake-page .profile-list-card h3 {
-    color: #456b4d;
+    color: #160F0C;
 }
 
 .jake-page .profile-list-card li::marker {
-    color: #82a987;
+    color: #887D77;
 }
 
 
@@ -400,15 +400,15 @@
     background:
         linear-gradient(
             145deg,
-            #f8faf3,
-            #eaf1e5
+            #887D77,
+            #887D77
         );
 
-    border: 1px solid #c8d5c5;
+    border: 1px solid #887D77;
     border-radius: 16px;
 
     box-shadow:
-        3px 4px 0 rgba(69, 107, 77, 0.07);
+        3px 4px 0 rgba(136, 125, 119, 0.07);
 }
 
 .jake-page .relationship-card:nth-child(odd) {
@@ -420,7 +420,7 @@
 }
 
 .jake-page .relationship-card h3 {
-    color: #456b4d;
+    color: #160F0C;
 }
 
 
@@ -432,20 +432,20 @@
     background:
         linear-gradient(
             90deg,
-            #e3eadc,
-            #f0f4e9,
-            #e3eadc
+            #887D77,
+            #887D77,
+            #887D77
         );
 
-    border-top: 1px solid #cbd6c4;
+    border-top: 1px solid #887D77;
 }
 
 .jake-page .footer-left {
-    color: #456b4d;
+    color: #160F0C;
 }
 
 .jake-page .footer-right {
-    color: #718073;
+    color: #160F0C;
 }
 
 
@@ -454,8 +454,8 @@
    ========================================================= */
 
 .jake-page ::selection {
-    background: #82a987;
-    color: #f8faf3;
+    background: #887D77;
+    color: #887D77;
 }
 
 
