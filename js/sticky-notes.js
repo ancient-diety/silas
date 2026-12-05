@@ -477,7 +477,7 @@ async function loadStickyNotes() {
 
 
         article.className =
-            `sticky-note note-${note.color} note-${note.size}`;
+            `sticky-note note-color-${note.color} note-size-${note.size}`;
 
 
         const pin =
